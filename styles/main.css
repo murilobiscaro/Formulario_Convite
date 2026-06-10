@@ -1,0 +1,11 @@
+.container {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    margin-inline: auto;
+    width: 35rem;
+
+    & h2 {
+        font: var(--heading-md);
+        color: var(--text-heading);
+    }
+}

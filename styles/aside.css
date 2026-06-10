@@ -1,0 +1,24 @@
+aside {
+   background-image: url(../assets/Background-aside.png);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+
+   & div {
+    padding: 2rem;
+
+        & h1 {
+            font: var(--logo);
+            color: #FF598B;
+        }
+
+        & p {
+            font: var(--body-lh);
+            color: var(--text-body);
+        }
+
+        & img {
+            margin-bottom: 1rem;
+        }
+    }    
+}
